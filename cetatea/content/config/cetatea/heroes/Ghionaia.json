@@ -55,16 +55,40 @@
 			},
 			"bonuses" : {
 				"griffin2cZgriptor" : {
-					"subtype" : "griffin"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "griffin",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"royalGriffin2cZgriptor" : {
-					"subtype" : "royalGriffin"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "royalGriffin",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"roc2cZgriptor" : {
-					"subtype" : "roc"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "roc",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"thunderbird2cZgriptor" : {
-					"subtype" : "thunderbird"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "thunderbird",
+							"includeUpgrades" : false
+						}
+					]
 				}
 			}
 		}
