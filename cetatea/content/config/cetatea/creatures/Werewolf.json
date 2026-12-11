@@ -42,9 +42,12 @@
 		},
 		"abilities" : {
 			"transmutation" : {
-				"type" : "TRANSMUTATION",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"val" : 10,
-				"subtype" : "transmutationPerHealth"
+				"subtype" : "transmutation",
+				"addInfo" : {
+					"transmuteBy" : "health"
+				}
 			}
 		},
 		"stackExperience" : [

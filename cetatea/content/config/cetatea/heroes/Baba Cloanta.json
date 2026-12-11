@@ -54,7 +54,6 @@
 		"specialty" : {
 			"bonuses" : {
 				"fortune" : {
-					"addInfo" : 0,
 					"subtype" : "fortune",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}

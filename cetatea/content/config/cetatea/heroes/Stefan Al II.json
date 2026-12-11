@@ -48,7 +48,6 @@
 		"specialty" : {
 			"bonuses" : {
 				"prayer" : {
-					"addInfo" : 0,
 					"subtype" : "prayer",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}
