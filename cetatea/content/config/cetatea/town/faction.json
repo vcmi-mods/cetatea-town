@@ -1,7 +1,9 @@
 {
 	"cetatea" : {
 		"name" : "Cetatea",
-		"nativeTerrain" : ["grass"],
+		"nativeTerrain" : [
+			"grass"
+		],
 		"boat" : "boatCastle",
 		"alignment" : "good",
 		"creatureBackground" : {
